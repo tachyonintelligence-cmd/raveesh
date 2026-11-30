@@ -1,2 +1,5 @@
-# raveesh
-Digital visiting card — Raveesh [cb:77f271bd-b8fe-4b85-acec-df25993f8b00]
+# Raveesh — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/raveesh/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
